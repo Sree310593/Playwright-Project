@@ -2,12 +2,12 @@
 // Cleaner test imports
 // Less duplicate constructor code
 // Easier maintenance when page objects are renamed or added
-const LoginPage = require('./pageobject_E2E/LoginPage');
-const RegistrationPage = require('./pageobject_E2E/RegistrationPage');
-const DashboardPage = require('./pageobject_E2E/DashboardPage');
-const CartPage = require('./pageobject_E2E/CartPage');
-const CheckoutPage = require('./pageobject_E2E/CheckoutPage');
-const OrdersPage = require('./pageobject_E2E/OrdersPage');
+const LoginPage = require('./pageobject_academyE2E/LoginPage');
+const RegistrationPage = require('./pageobject_academyE2E/RegistrationPage');
+const DashboardPage = require('./pageobject_academyE2E/DashboardPage');
+const CartPage = require('./pageobject_academyE2E/CartPage');
+const CheckoutPage = require('./pageobject_academyE2E/CheckoutPage');
+const OrdersPage = require('./pageobject_academyE2E/OrdersPage');
 
 class AcademyPOManager {
     constructor(page) {
