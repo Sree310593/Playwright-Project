@@ -19,7 +19,8 @@ console.log('Login email is', uniqueEmail);
 // Verify carried-over account details and complete registration.
 await signupPage.verifyPrepopulatedName(name);
 await signupPage.verifyPrepopulatedEmail(email);
-await signupPage.enterPassword(testData.passwordData.password);
+// TEST_USER_PASSWORD overrides the default from the JSON test data.
+await signupPage.enterPassword(process.env.TEST_USER_PASSWORD || testData.passwordData.password);
 const { Day, Month, years } = testData.accountInformation.DOB;
 await signupPage.selectDOB(Day, Month, years);
 await signupPage.checkNewsletter();
