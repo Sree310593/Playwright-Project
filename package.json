@@ -1,9 +1,14 @@
 {
-  "name": "project-1",
+  "name": "playwright-project",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
+  "description": "Playwright E2E UI tests (page object model) used by the QA agent",
+  "scripts": {
+    "test": "playwright test",
+    "test:chrome": "playwright test --project=chrome",
+    "test:safari": "playwright test --project=safari",
+    "test:headed": "playwright test --project=chrome --headed",
+    "report": "playwright show-report"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

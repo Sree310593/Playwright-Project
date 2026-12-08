@@ -14,7 +14,9 @@ test(`@Webst Client App login for ${dataSet.productName}`, async ({ page }) => {
       ordersPage
    } = poManager;
    await loginPage.open();
-   const { emailName, emailDomain, password, productName } = dataSet;
+   const { emailName, emailDomain, productName } = dataSet;
+   // TEST_USER_PASSWORD overrides the default from the JSON test data.
+   const password = process.env.TEST_USER_PASSWORD || dataSet.password;
 
 await loginPage.openRegistration();
 const uniqueEmail = `${emailName}+${Date.now()}${emailDomain}`;
